@@ -1,5 +1,7 @@
 # flutter-skills
 
+_By [Tahe Ben Said](https://tahebensaid.dev), senior mobile engineer. More apps and tools at [tahebensaid.dev](https://tahebensaid.dev)._
+
 Small tools I use on real Flutter projects, packaged so you can use them too. Each one lives in its own repo and works as an agent skill for Claude Code or any agent that supports the Agent Skills format, and on its own without an agent.
 
 | Tool | What it does |
