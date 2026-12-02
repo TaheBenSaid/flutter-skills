@@ -20,6 +20,8 @@ Not Flutter-specific, for any stack:
 | [pr-self-check](https://github.com/TaheBenSaid/pr-self-check) | Flags secrets, debug leftovers, conflict markers and oversized PRs before your reviewer does. |
 | [agent-rules-starter](https://github.com/TaheBenSaid/agent-rules-starter) | A template and examples for the rules file your AI coding agent reads before every task. |
 | [kind-code-review](https://github.com/TaheBenSaid/kind-code-review) | Labels, rewrites and a phrasebook for review comments that are clear without hurting. |
+| [whatbuilt](https://github.com/TaheBenSaid/whatbuilt) | `npx whatbuilt --device` tells you what every app on your phone was built with: Flutter, React Native, Compose, Unity and more. |
+| [npx-tahebensaid](https://github.com/TaheBenSaid/npx-tahe) | My business card in your terminal. Run `npx tahebensaid`, then fork it and make yours. |
 
 I'm adding one tool at a time, each tied to a problem I write about. Watch this repo to hear about the next one.
 
